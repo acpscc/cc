@@ -431,7 +431,7 @@ body.lb-lock{overflow:hidden;}
 /* ---------- Rounded corners on all images ---------- */
 img{border-radius:16px;}
 .mark img,.foot-mark img{border-radius:12px;}
-.hero-badge,.teaser-badge,.advisor-card,.member-card,.gallery-tile,.photo-card,.event-banner{border-radius:20px;}
+.hero-badge,.teaser-badge,.advisor-card,.member-card,.gallery-tile,.photo-card{border-radius:20px;}
 .photo-img img,.advisor-card img,.member-photo img,.gallery-tile img,.event-banner img{border-radius:inherit;}
 .photo-img{border-radius:inherit;}
-.event-banner{margin:16px 16px 0;}
+.event-banner,.event-banner img{border-radius:0;}
